@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VisaBae — Europass CV, Cover Letter, Visa & Job Assistance</title>
+  <meta name="description" content="Professional Europass CV, Cover Letter, and Visa & Job Application assistance. Search Europe jobs and apply with VisaBae.">
+  <!-- Tailwind via CDN (no build needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .card { border-radius: 1.5rem; border: 1px solid #e5e7eb; background: white; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .btn { border-radius: 1rem; padding: .6rem 1rem; font-size: .9rem; }
+    .btn-primary { background:#2563eb; color:white; }
+    .btn-primary:hover{ background:#1d4ed8; }
+    .btn-outline { border:1px solid #cbd5e1; }
+    .btn-outline:hover { border-color:#2563eb; color:#1d4ed8; }
+    .badge { font-size:.7rem; padding:.25rem .6rem; border-radius:.7rem; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-blue-600 text-white font-bold">V</span>
+        <span class="text-xl font-semibold tracking-tight">VisaBae</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#jobs" class="hover:text-blue-600">Jobs</a>
+        <a href="#services" class="hover:text-blue-600">Services</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#why" class="hover:text-blue-600">Why Us</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+      <a href="https://wa.me/917042332860" class="btn btn-primary inline-flex items-center gap-2 shadow">
+        <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-blue-50 to-white"></div>
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Your Gateway to <span class="text-blue-700">Europe & Abroad</span> Careers
+        </h1>
+        <p class="mt-4 text-slate-600 text-base md:text-lg">
+          Professional <strong>Europass CV</strong>, tailored <strong>Cover Letters</strong>, and
+          complete <strong>Visa & Job Application</strong> assistance — all in one place.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#jobs" class="btn btn-primary">Search Jobs</a>
+          <a href="#contact" class="btn btn-outline">Contact Now</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-sm text-slate-600">
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4"></i> GDPR-minded</div>
+          <div class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4"></i> ATS Friendly</div>
+          <div class="flex items-center gap-2"><i data-lucide="globe" class="w-4 h-4"></i> Global-ready</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] card p-6 grid place-items-center">
+          <div class="grid gap-4 w-full">
+            <div class="rounded-2xl bg-blue-600/10 p-4">
+              <div class="text-xs uppercase tracking-wide text-blue-700 font-semibold">Sample Highlight</div>
+              <div class="mt-1 text-sm text-slate-700">Impact-driven bullet points written for hiring managers.</div>
+            </div>
+            <div class="rounded-2xl bg-amber-500/10 p-4">
+              <div class="text-xs uppercase tracking-wide text-amber-700 font-semibold">Clean Layout</div>
+              <div class="mt-1 text-sm text-slate-700">Europass format with modern, readable typography.</div>
+            </div>
+            <div class="rounded-2xl bg-emerald-500/10 p-4">
+              <div class="text-xs uppercase tracking-wide text-emerald-700 font-semibold">Visa Docs</div>
+              <div class="mt-1 text-sm text-slate-700">SOP/LOI crafted to clearly convey intent & eligibility.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jobs (preview with mock data) -->
+  <section id="jobs" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex items-end justify-between mb-6">
+      <h2 class="text-2xl md:text-3xl font-bold">Search Jobs in Europe</h2>
+      <span class="text-xs text-slate-500">Preview • Live data will connect via API</span>
+    </div>
+    <form id="jobForm" class="card p-4 md:p-6">
+      <div class="grid md:grid-cols-4 gap-3">
+        <input id="q" placeholder="Job title (e.g., Nurse, Driver, Engineer)"
+          class="rounded-2xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" />
+        <input id="where" placeholder="City/Country (e.g., Germany, Netherlands)"
+          class="rounded-2xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" />
+        <select id="type"
+          class="rounded-2xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600">
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Contract</option>
+        </select>
+        <button id="searchBtn" type="submit" class="btn btn-primary disabled:opacity-60">Search Jobs</button>
+      </div>
+    </form>
+
+    <div id="jobList" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <div class="mt-8 rounded-3xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
+      <strong>Note:</strong> In production, this section will connect to job APIs (Adzuna/Jooble/EURES). Candidates can either
+      apply on the employer site or choose <em>Apply with VisaBae</em> for guided support.
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex items-end justify-between mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold">Services</h2>
+      <a href="#contact" class="text-sm text-blue-700 hover:underline">Need something custom?</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card p-5">
+        <div class="mb-3 text-blue-700"><i data-lucide="file-text" class="w-8 h-8"></i></div>
+        <h3 class="font-semibold text-lg">Europass CV Writing</h3>
+        <p class="mt-2 text-sm text-slate-600">Europe-standard CVs tailored to your profile, ATS-friendly formatting.</p>
+      </div>
+      <div class="card p-5">
+        <div class="mb-3 text-blue-700"><i data-lucide="mail" class="w-8 h-8"></i></div>
+        <h3 class="font-semibold text-lg">Cover Letter (Europe & Abroad)</h3>
+        <p class="mt-2 text-sm text-slate-600">Role-specific cover letters that highlight achievements.</p>
+      </div>
+      <div class="card p-5">
+        <div class="mb-3 text-blue-700"><i data-lucide="shield-check" class="w-8 h-8"></i></div>
+        <h3 class="font-semibold text-lg">Documents for Visa & Jobs</h3>
+        <p class="mt-2 text-sm text-slate-600">SOP/LOI, experience letters, affidavits, and professional checklists.</p>
+      </div>
+      <div class="card p-5">
+        <div class="mb-3 text-blue-700"><i data-lucide="globe" class="w-8 h-8"></i></div>
+        <h3 class="font-semibold text-lg">Application Assistance</h3>
+        <p class="mt-2 text-sm text-slate-600">End-to-end guidance for job & visa applications.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold">About VisaBae</h2>
+        <p class="mt-4 text-slate-600">
+          We craft professional documents and offer hands-on guidance for candidates targeting roles in Europe and abroad.
+          From ATS-optimized Europass CVs to polished cover letters and visa documentation, we help you present your best self.
+        </p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+          <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i> Fast turnaround</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i> 100% customized</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i> Europe-standard formats</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i> Confidential & secure</li>
+        </ul>
+      </div>
+      <div class="card p-6">
+        <h3 class="font-semibold">How it works</h3>
+        <ol class="mt-3 space-y-3 text-sm text-slate-700 list-decimal list-inside">
+          <li>Share your details via WhatsApp or the contact form.</li>
+          <li>Get a quick consultation and a custom quote.</li>
+          <li>We draft, review, and finalize your documents.</li>
+          <li>Receive print-ready and ATS-friendly files.</li>
+        </ol>
+        <div class="mt-5 flex gap-3">
+          <a href="#contact" class="btn btn-primary">Start Now</a>
+          <a href="tel:+917042332860" class="btn btn-outline inline-flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">Why Choose Us</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-5">
+      <div class="card p-6">
+        <h3 class="font-semibold text-lg">Quality & Compliance</h3>
+        <p class="mt-2 text-sm text-slate-600">We align with Europass standards and best practices used by EU recruiters.</p>
+      </div>
+      <div class="card p-6">
+        <h3 class="font-semibold text-lg">Personalized Approach</h3>
+        <p class="mt-2 text-sm text-slate-600">Every document is written from scratch for your profile and target country.</p>
+      </div>
+      <div class="card p-6">
+        <h3 class="font-semibold text-lg">Secure Handling</h3>
+        <p class="mt-2 text-sm text-slate-600">Your data stays confidential. We only collect what's necessary for your application.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold">Contact</h2>
+        <p class="mt-3 text-slate-600 text-sm">
+          Reach out on WhatsApp or send your details — we'll get back within 24 hours.
+        </p>
+        <div class="mt-5 space-y-3 text-sm">
+          <a href="tel:+917042332860" class="flex items-center gap-2 hover:text-blue-700"><i data-lucide="phone" class="w-4 h-4"></i> +91 7042332860</a>
+          <a href="https://wa.me/917042332860" class="flex items-center gap-2 hover:text-blue-700"><i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Chat</a>
+          <a href="mailto:contact@visabae.com" class="flex items-center gap-2 hover:text-blue-700"><i data-lucide="mail" class="w-4 h-4"></i> contact@visabae.com</a>
+        </div>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Thanks! We\'ll contact you shortly.');" class="card p-6">
+        <div class="grid gap-4">
+          <div>
+            <label class="block text-sm font-medium">Full Name</label>
+            <input required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Email</label>
+            <input type="email" required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="you@example.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Message</label>
+            <textarea rows="4" required class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" placeholder="Tell us what you need"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-slate-600 flex flex-col md:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> VisaBae. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-blue-700">Privacy</a>
+        <a href="#" class="hover:text-blue-700">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Icons init
+    lucide.createIcons();
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mock jobs
+    const MOCK_JOBS = [
+      { id: 1, title: 'Software Engineer', company: 'Tech GmbH', location: 'Berlin, DE', salary: '€60-75k', source: 'Adzuna', url: '#' },
+      { id: 2, title: 'Nurse (EU Blue Card)', company: 'HealthCare SA', location: 'Paris, FR', salary: '€32-40k', source: 'Jooble', url: '#' },
+      { id: 3, title: 'Logistics Coordinator', company: 'Logis BV', location: 'Rotterdam, NL', salary: '€38-45k', source: 'EURES', url: '#' },
+    ];
+
+    const list = document.getElementById('jobList');
+    const form = document.getElementById('jobForm');
+    const qInput = document.getElementById('q');
+    const whereInput = document.getElementById('where');
+
+    function renderJobs(jobs) {
+      list.innerHTML = '';
+      if (!jobs.length) {
+        list.innerHTML = '<div class="text-sm text-slate-600">No results. Try different keywords or location.</div>';
+        return;
+      }
+      jobs.forEach(j => {
+        const card = document.createElement('div');
+        card.className = 'card p-5';
+        card.innerHTML = `
+          <div class="text-xs text-slate-500">Source: ${j.source}</div>
+          <h3 class="mt-1 text-lg font-semibold">${j.title}</h3>
+          <div class="text-sm text-slate-700">${j.company}</div>
+          <div class="text-sm text-slate-600">${j.location}</div>
+          <div class="text-sm font-medium mt-1">${j.salary}</div>
+          <div class="mt-4 flex gap-2">
+            <a class="btn btn-outline" href="${j.url}">View</a>
+            <a class="btn btn-primary" href="#contact">Apply with VisaBae</a>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    renderJobs(MOCK_JOBS);
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = qInput.value.trim().toLowerCase();
+      const where = whereInput.value.trim().toLowerCase();
+      const filtered = MOCK_JOBS.filter(j =>
+        (!q || j.title.toLowerCase().includes(q)) &&
+        (!where || j.location.toLowerCase().includes(where))
+      );
+      renderJobs(filtered);
+    });
+  </script>
+</body>
+</html>
